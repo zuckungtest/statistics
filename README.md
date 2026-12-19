@@ -21,8 +21,8 @@
 		<td>10491</td>
 		<td>10500</td>
 		<td>10508</td>
-		<td>10512</td>
-		<td>+ 4</td>
+		<td>10515</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>automata.destruction.0percent</td>
@@ -32,8 +32,8 @@
 		<td>9527</td>
 		<td>9535</td>
 		<td>9544</td>
-		<td>9547</td>
-		<td>+ 3</td>
+		<td>9549</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>automata.in.human.space</td>
@@ -43,8 +43,8 @@
 		<td>8935</td>
 		<td>8940</td>
 		<td>8947</td>
-		<td>8950</td>
-		<td>+ 3</td>
+		<td>8952</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>better.starts</td>
@@ -54,8 +54,8 @@
 		<td>10064</td>
 		<td>10072</td>
 		<td>10080</td>
-		<td>10083</td>
-		<td>+ 3</td>
+		<td>10087</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>boss.loot</td>
@@ -65,8 +65,8 @@
 		<td>9412</td>
 		<td>9418</td>
 		<td>9426</td>
-		<td>9430</td>
-		<td>+ 4</td>
+		<td>9433</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>bunrodea.missions</td>
@@ -76,8 +76,8 @@
 		<td>10294</td>
 		<td>10300</td>
 		<td>10308</td>
-		<td>10311</td>
-		<td>+ 3</td>
+		<td>10313</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>captureable.person.ships</td>
@@ -87,8 +87,8 @@
 		<td>9141</td>
 		<td>9150</td>
 		<td>9159</td>
-		<td>9162</td>
-		<td>+ 3</td>
+		<td>9165</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>coalition.shopping</td>
@@ -98,8 +98,8 @@
 		<td>9589</td>
 		<td>9598</td>
 		<td>9605</td>
-		<td>9608</td>
-		<td>+ 3</td>
+		<td>9610</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>combat.ai</td>
@@ -109,8 +109,8 @@
 		<td>9960</td>
 		<td>9970</td>
 		<td>9981</td>
-		<td>9984</td>
-		<td>+ 3</td>
+		<td>9986</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>comets</td>
@@ -120,8 +120,8 @@
 		<td>4530</td>
 		<td>4536</td>
 		<td>4544</td>
-		<td>4547</td>
-		<td>+ 3</td>
+		<td>4549</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>control.station</td>
@@ -131,8 +131,8 @@
 		<td>9713</td>
 		<td>9721</td>
 		<td>9731</td>
-		<td>9734</td>
-		<td>+ 3</td>
+		<td>9736</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>disable.person.ships</td>
@@ -142,8 +142,8 @@
 		<td>7891</td>
 		<td>7896</td>
 		<td>7903</td>
-		<td>7906</td>
-		<td>+ 3</td>
+		<td>7908</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>disable.spaceport.repeatables</td>
@@ -153,8 +153,8 @@
 		<td>2585</td>
 		<td>2592</td>
 		<td>2599</td>
-		<td>2602</td>
-		<td>+ 3</td>
+		<td>2604</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>expert.crew.members</td>
@@ -164,8 +164,8 @@
 		<td>9068</td>
 		<td>9075</td>
 		<td>9084</td>
-		<td>9088</td>
-		<td>+ 4</td>
+		<td>9090</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>flare.play</td>
@@ -175,8 +175,8 @@
 		<td>7225</td>
 		<td>7230</td>
 		<td>7238</td>
-		<td>7241</td>
-		<td>+ 3</td>
+		<td>7243</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>fleet.mercy</td>
@@ -186,8 +186,8 @@
 		<td>2768</td>
 		<td>2776</td>
 		<td>2784</td>
-		<td>2788</td>
-		<td>+ 4</td>
+		<td>2790</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>galactic.capital.investment</td>
@@ -197,8 +197,8 @@
 		<td>9930</td>
 		<td>9937</td>
 		<td>9948</td>
-		<td>9951</td>
-		<td>+ 3</td>
+		<td>9955</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>gegno.pirates</td>
@@ -208,8 +208,8 @@
 		<td>8888</td>
 		<td>8895</td>
 		<td>8903</td>
-		<td>8907</td>
-		<td>+ 4</td>
+		<td>8909</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>hai.side.mission.unlocker</td>
@@ -219,8 +219,8 @@
 		<td>7715</td>
 		<td>7720</td>
 		<td>7727</td>
-		<td>7730</td>
-		<td>+ 3</td>
+		<td>7736</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>heavy.traffic</td>
@@ -230,8 +230,8 @@
 		<td>4284</td>
 		<td>4292</td>
 		<td>4299</td>
-		<td>4303</td>
-		<td>+ 4</td>
+		<td>4305</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>highrollers.ltd</td>
@@ -241,8 +241,8 @@
 		<td>7299</td>
 		<td>7305</td>
 		<td>7313</td>
-		<td>7316</td>
-		<td>+ 3</td>
+		<td>7318</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>human.labels</td>
@@ -252,8 +252,8 @@
 		<td>7731</td>
 		<td>7737</td>
 		<td>7744</td>
-		<td>7747</td>
-		<td>+ 3</td>
+		<td>7749</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>job.coloring</td>
@@ -263,8 +263,8 @@
 		<td>4785</td>
 		<td>4794</td>
 		<td>4801</td>
-		<td>4804</td>
-		<td>+ 3</td>
+		<td>4806</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>jump.gates</td>
@@ -274,8 +274,8 @@
 		<td>8203</td>
 		<td>8208</td>
 		<td>8215</td>
-		<td>8221</td>
-		<td>+ 6</td>
+		<td>8223</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>kestrel.unlocks</td>
@@ -285,8 +285,8 @@
 		<td>7896</td>
 		<td>7902</td>
 		<td>7909</td>
-		<td>7913</td>
-		<td>+ 4</td>
+		<td>7915</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>kor.efret.shipyard</td>
@@ -296,8 +296,8 @@
 		<td>8469</td>
 		<td>8476</td>
 		<td>8483</td>
-		<td>8487</td>
-		<td>+ 4</td>
+		<td>8489</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>landing.images</td>
@@ -307,8 +307,8 @@
 		<td>8004</td>
 		<td>8011</td>
 		<td>8018</td>
-		<td>8021</td>
-		<td>+ 3</td>
+		<td>8023</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>landing.images.highres</td>
@@ -318,8 +318,8 @@
 		<td>7473</td>
 		<td>7480</td>
 		<td>7487</td>
-		<td>7490</td>
-		<td>+ 3</td>
+		<td>7493</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>licenses</td>
@@ -329,8 +329,8 @@
 		<td>8890</td>
 		<td>8898</td>
 		<td>8907</td>
-		<td>8912</td>
-		<td>+ 5</td>
+		<td>8915</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>mission.helper</td>
@@ -340,8 +340,8 @@
 		<td>9559</td>
 		<td>9565</td>
 		<td>9574</td>
-		<td>9580</td>
-		<td>+ 6</td>
+		<td>9584</td>
+		<td>+ 10</td>
 	</tr>
 	<tr>
 		<td>more.arfectas</td>
@@ -351,8 +351,8 @@
 		<td>8219</td>
 		<td>8226</td>
 		<td>8234</td>
-		<td>8237</td>
-		<td>+ 3</td>
+		<td>8241</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>more.boarding.missions</td>
@@ -362,8 +362,8 @@
 		<td>8760</td>
 		<td>8768</td>
 		<td>8778</td>
-		<td>8782</td>
-		<td>+ 4</td>
+		<td>8784</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>more.person.ships</td>
@@ -373,8 +373,8 @@
 		<td>7550</td>
 		<td>7555</td>
 		<td>7563</td>
-		<td>7567</td>
-		<td>+ 4</td>
+		<td>7569</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>no.more.mereti.mines</td>
@@ -384,8 +384,8 @@
 		<td>7245</td>
 		<td>7251</td>
 		<td>7258</td>
-		<td>7261</td>
-		<td>+ 3</td>
+		<td>7263</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>outfits.weapon.slot</td>
@@ -395,8 +395,8 @@
 		<td>7844</td>
 		<td>7850</td>
 		<td>7857</td>
-		<td>7860</td>
-		<td>+ 3</td>
+		<td>7862</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>paint.your.ships</td>
@@ -406,8 +406,8 @@
 		<td>7978</td>
 		<td>7987</td>
 		<td>7997</td>
-		<td>8002</td>
-		<td>+ 5</td>
+		<td>8004</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>planet.map</td>
@@ -417,8 +417,8 @@
 		<td>7026</td>
 		<td>7034</td>
 		<td>7041</td>
-		<td>7045</td>
-		<td>+ 4</td>
+		<td>7047</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>portable.outfitter</td>
@@ -428,8 +428,8 @@
 		<td>704</td>
 		<td>709</td>
 		<td>716</td>
-		<td>719</td>
-		<td>+ 3</td>
+		<td>721</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>quarg.farm</td>
@@ -439,8 +439,8 @@
 		<td>8365</td>
 		<td>8372</td>
 		<td>8379</td>
-		<td>8383</td>
-		<td>+ 4</td>
+		<td>8386</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>ship.cores</td>
@@ -461,8 +461,8 @@
 		<td>8368</td>
 		<td>8374</td>
 		<td>8386</td>
-		<td>8390</td>
-		<td>+ 4</td>
+		<td>8392</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>show.reputation</td>
@@ -472,8 +472,8 @@
 		<td>8457</td>
 		<td>8463</td>
 		<td>8473</td>
-		<td>8476</td>
-		<td>+ 3</td>
+		<td>8478</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>snowfeather.robotics</td>
@@ -483,8 +483,8 @@
 		<td>8004</td>
 		<td>8011</td>
 		<td>8018</td>
-		<td>8021</td>
-		<td>+ 3</td>
+		<td>8023</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>space.fauna</td>
@@ -494,8 +494,8 @@
 		<td>7330</td>
 		<td>7337</td>
 		<td>7344</td>
-		<td>7347</td>
-		<td>+ 3</td>
+		<td>7349</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>too.many.asteroids</td>
@@ -505,8 +505,8 @@
 		<td>6609</td>
 		<td>6615</td>
 		<td>6625</td>
-		<td>6629</td>
-		<td>+ 4</td>
+		<td>6631</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>tribute.republic</td>
@@ -516,8 +516,8 @@
 		<td>7120</td>
 		<td>7125</td>
 		<td>7132</td>
-		<td>7135</td>
-		<td>+ 3</td>
+		<td>7137</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>uniques</td>
@@ -527,8 +527,8 @@
 		<td>8217</td>
 		<td>8224</td>
 		<td>8234</td>
-		<td>8238</td>
-		<td>+ 4</td>
+		<td>8240</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>vague.improvements</td>
@@ -538,8 +538,8 @@
 		<td>4295</td>
 		<td>4302</td>
 		<td>4309</td>
-		<td>4313</td>
-		<td>+ 4</td>
+		<td>4315</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td></td>
@@ -549,8 +549,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>363532</td>
-		<td>167</td>
+		<td>363644</td>
+		<td>279</td>
 	</tr>
 </table>
 </sub></sup>
@@ -575,8 +575,8 @@
 		<td>10491</td>
 		<td>10500</td>
 		<td>10508</td>
-		<td>10512</td>
-		<td>+ 4</td>
+		<td>10515</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>bunrodea.missions</td>
@@ -586,8 +586,8 @@
 		<td>10294</td>
 		<td>10300</td>
 		<td>10308</td>
-		<td>10311</td>
-		<td>+ 3</td>
+		<td>10313</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>better.starts</td>
@@ -597,8 +597,8 @@
 		<td>10064</td>
 		<td>10072</td>
 		<td>10080</td>
-		<td>10083</td>
-		<td>+ 3</td>
+		<td>10087</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>combat.ai</td>
@@ -608,8 +608,8 @@
 		<td>9960</td>
 		<td>9970</td>
 		<td>9981</td>
-		<td>9984</td>
-		<td>+ 3</td>
+		<td>9986</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>galactic.capital.investment</td>
@@ -619,8 +619,8 @@
 		<td>9930</td>
 		<td>9937</td>
 		<td>9948</td>
-		<td>9951</td>
-		<td>+ 3</td>
+		<td>9955</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>control.station</td>
@@ -630,8 +630,8 @@
 		<td>9713</td>
 		<td>9721</td>
 		<td>9731</td>
-		<td>9734</td>
-		<td>+ 3</td>
+		<td>9736</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>coalition.shopping</td>
@@ -641,8 +641,8 @@
 		<td>9589</td>
 		<td>9598</td>
 		<td>9605</td>
-		<td>9608</td>
-		<td>+ 3</td>
+		<td>9610</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>mission.helper</td>
@@ -652,8 +652,8 @@
 		<td>9559</td>
 		<td>9565</td>
 		<td>9574</td>
-		<td>9580</td>
-		<td>+ 6</td>
+		<td>9584</td>
+		<td>+ 10</td>
 	</tr>
 	<tr>
 		<td>automata.destruction.0percent</td>
@@ -663,8 +663,8 @@
 		<td>9527</td>
 		<td>9535</td>
 		<td>9544</td>
-		<td>9547</td>
-		<td>+ 3</td>
+		<td>9549</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>boss.loot</td>
@@ -674,8 +674,8 @@
 		<td>9412</td>
 		<td>9418</td>
 		<td>9426</td>
-		<td>9430</td>
-		<td>+ 4</td>
+		<td>9433</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>captureable.person.ships</td>
@@ -685,8 +685,8 @@
 		<td>9141</td>
 		<td>9150</td>
 		<td>9159</td>
-		<td>9162</td>
-		<td>+ 3</td>
+		<td>9165</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>expert.crew.members</td>
@@ -696,8 +696,8 @@
 		<td>9068</td>
 		<td>9075</td>
 		<td>9084</td>
-		<td>9088</td>
-		<td>+ 4</td>
+		<td>9090</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>automata.in.human.space</td>
@@ -707,8 +707,8 @@
 		<td>8935</td>
 		<td>8940</td>
 		<td>8947</td>
-		<td>8950</td>
-		<td>+ 3</td>
+		<td>8952</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>licenses</td>
@@ -718,8 +718,8 @@
 		<td>8890</td>
 		<td>8898</td>
 		<td>8907</td>
-		<td>8912</td>
-		<td>+ 5</td>
+		<td>8915</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>gegno.pirates</td>
@@ -729,8 +729,8 @@
 		<td>8888</td>
 		<td>8895</td>
 		<td>8903</td>
-		<td>8907</td>
-		<td>+ 4</td>
+		<td>8909</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>more.boarding.missions</td>
@@ -740,8 +740,8 @@
 		<td>8760</td>
 		<td>8768</td>
 		<td>8778</td>
-		<td>8782</td>
-		<td>+ 4</td>
+		<td>8784</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>kor.efret.shipyard</td>
@@ -751,8 +751,8 @@
 		<td>8469</td>
 		<td>8476</td>
 		<td>8483</td>
-		<td>8487</td>
-		<td>+ 4</td>
+		<td>8489</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>show.reputation</td>
@@ -762,8 +762,8 @@
 		<td>8457</td>
 		<td>8463</td>
 		<td>8473</td>
-		<td>8476</td>
-		<td>+ 3</td>
+		<td>8478</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>ship.merging</td>
@@ -773,8 +773,8 @@
 		<td>8368</td>
 		<td>8374</td>
 		<td>8386</td>
-		<td>8390</td>
-		<td>+ 4</td>
+		<td>8392</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>quarg.farm</td>
@@ -784,19 +784,8 @@
 		<td>8365</td>
 		<td>8372</td>
 		<td>8379</td>
-		<td>8383</td>
-		<td>+ 4</td>
-	</tr>
-	<tr>
-		<td>uniques</td>
-		<td>8204</td>
-		<td>8207</td>
-		<td>8211</td>
-		<td>8217</td>
-		<td>8224</td>
-		<td>8234</td>
-		<td>8238</td>
-		<td>+ 4</td>
+		<td>8386</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>more.arfectas</td>
@@ -806,8 +795,19 @@
 		<td>8219</td>
 		<td>8226</td>
 		<td>8234</td>
-		<td>8237</td>
-		<td>+ 3</td>
+		<td>8241</td>
+		<td>+ 7</td>
+	</tr>
+	<tr>
+		<td>uniques</td>
+		<td>8204</td>
+		<td>8207</td>
+		<td>8211</td>
+		<td>8217</td>
+		<td>8224</td>
+		<td>8234</td>
+		<td>8240</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>jump.gates</td>
@@ -817,8 +817,8 @@
 		<td>8203</td>
 		<td>8208</td>
 		<td>8215</td>
-		<td>8221</td>
-		<td>+ 6</td>
+		<td>8223</td>
+		<td>+ 8</td>
 	</tr>
 	<tr>
 		<td>snowfeather.robotics</td>
@@ -828,8 +828,8 @@
 		<td>8004</td>
 		<td>8011</td>
 		<td>8018</td>
-		<td>8021</td>
-		<td>+ 3</td>
+		<td>8023</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>landing.images</td>
@@ -839,8 +839,8 @@
 		<td>8004</td>
 		<td>8011</td>
 		<td>8018</td>
-		<td>8021</td>
-		<td>+ 3</td>
+		<td>8023</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>paint.your.ships</td>
@@ -850,8 +850,8 @@
 		<td>7978</td>
 		<td>7987</td>
 		<td>7997</td>
-		<td>8002</td>
-		<td>+ 5</td>
+		<td>8004</td>
+		<td>+ 7</td>
 	</tr>
 	<tr>
 		<td>kestrel.unlocks</td>
@@ -861,8 +861,8 @@
 		<td>7896</td>
 		<td>7902</td>
 		<td>7909</td>
-		<td>7913</td>
-		<td>+ 4</td>
+		<td>7915</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>disable.person.ships</td>
@@ -872,8 +872,8 @@
 		<td>7891</td>
 		<td>7896</td>
 		<td>7903</td>
-		<td>7906</td>
-		<td>+ 3</td>
+		<td>7908</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>outfits.weapon.slot</td>
@@ -883,8 +883,8 @@
 		<td>7844</td>
 		<td>7850</td>
 		<td>7857</td>
-		<td>7860</td>
-		<td>+ 3</td>
+		<td>7862</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>human.labels</td>
@@ -894,8 +894,8 @@
 		<td>7731</td>
 		<td>7737</td>
 		<td>7744</td>
-		<td>7747</td>
-		<td>+ 3</td>
+		<td>7749</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>hai.side.mission.unlocker</td>
@@ -905,8 +905,8 @@
 		<td>7715</td>
 		<td>7720</td>
 		<td>7727</td>
-		<td>7730</td>
-		<td>+ 3</td>
+		<td>7736</td>
+		<td>+ 9</td>
 	</tr>
 	<tr>
 		<td>more.person.ships</td>
@@ -916,8 +916,8 @@
 		<td>7550</td>
 		<td>7555</td>
 		<td>7563</td>
-		<td>7567</td>
-		<td>+ 4</td>
+		<td>7569</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>landing.images.highres</td>
@@ -927,8 +927,8 @@
 		<td>7473</td>
 		<td>7480</td>
 		<td>7487</td>
-		<td>7490</td>
-		<td>+ 3</td>
+		<td>7493</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>space.fauna</td>
@@ -938,8 +938,8 @@
 		<td>7330</td>
 		<td>7337</td>
 		<td>7344</td>
-		<td>7347</td>
-		<td>+ 3</td>
+		<td>7349</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>highrollers.ltd</td>
@@ -949,8 +949,8 @@
 		<td>7299</td>
 		<td>7305</td>
 		<td>7313</td>
-		<td>7316</td>
-		<td>+ 3</td>
+		<td>7318</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>no.more.mereti.mines</td>
@@ -960,8 +960,8 @@
 		<td>7245</td>
 		<td>7251</td>
 		<td>7258</td>
-		<td>7261</td>
-		<td>+ 3</td>
+		<td>7263</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>flare.play</td>
@@ -971,8 +971,8 @@
 		<td>7225</td>
 		<td>7230</td>
 		<td>7238</td>
-		<td>7241</td>
-		<td>+ 3</td>
+		<td>7243</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>tribute.republic</td>
@@ -982,8 +982,8 @@
 		<td>7120</td>
 		<td>7125</td>
 		<td>7132</td>
-		<td>7135</td>
-		<td>+ 3</td>
+		<td>7137</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>planet.map</td>
@@ -993,8 +993,8 @@
 		<td>7026</td>
 		<td>7034</td>
 		<td>7041</td>
-		<td>7045</td>
-		<td>+ 4</td>
+		<td>7047</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>too.many.asteroids</td>
@@ -1004,8 +1004,8 @@
 		<td>6609</td>
 		<td>6615</td>
 		<td>6625</td>
-		<td>6629</td>
-		<td>+ 4</td>
+		<td>6631</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>job.coloring</td>
@@ -1015,8 +1015,8 @@
 		<td>4785</td>
 		<td>4794</td>
 		<td>4801</td>
-		<td>4804</td>
-		<td>+ 3</td>
+		<td>4806</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>comets</td>
@@ -1026,8 +1026,8 @@
 		<td>4530</td>
 		<td>4536</td>
 		<td>4544</td>
-		<td>4547</td>
-		<td>+ 3</td>
+		<td>4549</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>vague.improvements</td>
@@ -1037,8 +1037,8 @@
 		<td>4295</td>
 		<td>4302</td>
 		<td>4309</td>
-		<td>4313</td>
-		<td>+ 4</td>
+		<td>4315</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>heavy.traffic</td>
@@ -1048,8 +1048,8 @@
 		<td>4284</td>
 		<td>4292</td>
 		<td>4299</td>
-		<td>4303</td>
-		<td>+ 4</td>
+		<td>4305</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>fleet.mercy</td>
@@ -1059,8 +1059,8 @@
 		<td>2768</td>
 		<td>2776</td>
 		<td>2784</td>
-		<td>2788</td>
-		<td>+ 4</td>
+		<td>2790</td>
+		<td>+ 6</td>
 	</tr>
 	<tr>
 		<td>disable.spaceport.repeatables</td>
@@ -1070,8 +1070,8 @@
 		<td>2585</td>
 		<td>2592</td>
 		<td>2599</td>
-		<td>2602</td>
-		<td>+ 3</td>
+		<td>2604</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>portable.outfitter</td>
@@ -1081,8 +1081,8 @@
 		<td>704</td>
 		<td>709</td>
 		<td>716</td>
-		<td>719</td>
-		<td>+ 3</td>
+		<td>721</td>
+		<td>+ 5</td>
 	</tr>
 	<tr>
 		<td>ship.cores</td>
@@ -1103,8 +1103,8 @@
 		<td></td>
 		<td></td>
 		<td></td>
-		<td>363532</td>
-		<td>167</td>
+		<td>363644</td>
+		<td>279</td>
 	</tr>
 </table>
 </sub></sup>
