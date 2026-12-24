@@ -1,32 +1,32 @@
 # DOWNLOADS FOR EACH RELEASE:
-v1.1.13-captureable.person.ships | downloads: 241
+v1.1.13-captureable.person.ships | downloads: 243
 v1.1.12-captureable.person.ships | downloads: 8
-v1.0.14-mission.helper | downloads: 191
-v1.0.9-ship.merging | downloads: 290
-v1.0.30-additional.command.buttons.radial | downloads: 321
+v1.0.14-mission.helper | downloads: 194
+v1.0.9-ship.merging | downloads: 294
+v1.0.30-additional.command.buttons.radial | downloads: 323
 v1.0.13-mission.helper | downloads: 782
 v1.0.8-ship.merging | downloads: 561
 v1.0.29-additional.command.buttons.radial | downloads: 556
-v1.0.7-show.reputation | downloads: 898
-v1.0.9-control.station | downloads: 991
-v1.0.0-portable.outfitter | downloads: 765
-v1.0.8-coalition.shopping | downloads: 1079
-v1.0.10-boss.loot | downloads: 1078
-v1.0.5-vague.improvements | downloads: 1307
-v1.0.8-human.labels | downloads: 1384
+v1.0.7-show.reputation | downloads: 900
+v1.0.9-control.station | downloads: 993
+v1.0.0-portable.outfitter | downloads: 769
+v1.0.8-coalition.shopping | downloads: 1081
+v1.0.10-boss.loot | downloads: 1081
+v1.0.5-vague.improvements | downloads: 1311
+v1.0.8-human.labels | downloads: 1386
 v1.0.3-ship.cores | downloads: 210
-v1.1.14-galactic.capital.investment | downloads: 2224
+v1.1.14-galactic.capital.investment | downloads: 2228
 v1.0.2-ship.cores | downloads: 11
 v1.0.1-ship.cores | downloads: 10
 v1.0.12-mission.helper | downloads: 1568
-v1.0.2-heavy.traffic | downloads: 2229
-v1.0.2-fleet.mercy | downloads: 2236
+v1.0.2-heavy.traffic | downloads: 2231
+v1.0.2-fleet.mercy | downloads: 2239
 v1.0.0-ship.cores | downloads: 21
-v1.0.13-combat.ai | downloads: 2704
-v1.0.4-paint.your.ships | downloads: 2363
-v1.0.15-uniques | downloads: 2445
+v1.0.13-combat.ai | downloads: 2707
+v1.0.4-paint.your.ships | downloads: 2365
+v1.0.15-uniques | downloads: 2449
 v1.0.9-boss.loot | downloads: 1580
-v1.1.8-hai.side.mission.unlocker | downloads: 2421
+v1.1.8-hai.side.mission.unlocker | downloads: 2424
 v1.0.1-fleet.mercy | downloads: 539
 v1.0.0-fleet.mercy | downloads: 71
 v1.0.4-vague.improvements | downloads: 1390
@@ -34,28 +34,28 @@ v1.0.28-additional.command.buttons.radial | downloads: 2374
 v1.1.11-captureable.person.ships | downloads: 2791
 v1.0.14-uniques | downloads: 340
 v1.0.11-mission.helper | downloads: 864
-v1.0.10-expert.crew.members | downloads: 3016
+v1.0.10-expert.crew.members | downloads: 3019
 v1.0.8-control.station | downloads: 2279
 v1.0.7-ship.merging | downloads: 2198
 v1.0.3-vague.improvements | downloads: 35
 v1.0.12-combat.ai | downloads: 1119
-v1.0.4-job.coloring | downloads: 3510
+v1.0.4-job.coloring | downloads: 3513
 v1.0.1-heavy.traffic | downloads: 1939
 v1.0.3-job.coloring | downloads: 824
 v1.1.13-galactic.capital.investment | downloads: 2337
 v1.1.12-galactic.capital.investment | downloads: 375
 v1.0.0-heavy.traffic | downloads: 185
 v1.1.7-hai.side.mission.unlocker | downloads: 2055
-v1.1.6-more.boarding.missions | downloads: 4881
+v1.1.6-more.boarding.missions | downloads: 4886
 v1.1.6-hai.side.mission.unlocker | downloads: 14
-v1.1.4-space.fauna | downloads: 4357
+v1.1.4-space.fauna | downloads: 4359
 v1.0.10-mission.helper | downloads: 2181
 v1.0.8-boss.loot | downloads: 2763
 v1.0.7-control.station | downloads: 2325
 v1.0.6-show.reputation | downloads: 3986
 v1.0.6-ship.merging | downloads: 2057
-v1.0.1-comets | downloads: 4356
-v1.0.6-gegno.pirates | downloads: 4999
+v1.0.1-comets | downloads: 4359
+v1.0.6-gegno.pirates | downloads: 5001
 v1.0.5-gegno.pirates | downloads: 11
 v1.0.2-job.coloring | downloads: 443
 v1.0.7-boss.loot | downloads: 815
@@ -68,7 +68,7 @@ v1.0.4-boss.loot | downloads: 218
 v1.1.10-captureable.person.ships | downloads: 4088
 v1.1.11-galactic.capital.investment | downloads: 2971
 v1.1.10-galactic.capital.investment | downloads: 110
-v1.0.4-flare.play | downloads: 6475
+v1.0.4-flare.play | downloads: 6477
 v1.0.3-boss.loot | downloads: 935
 v1.0.27-additional.command.buttons.radial | downloads: 5514
 v1.0.9-mission.helper | downloads: 2538
@@ -87,29 +87,29 @@ v1.0.26-additional.command.buttons.radial | downloads: 388
 v1.0.8-mission.helper | downloads: 369
 v1.0.2-boss.loot | downloads: 409
 v1.0.3-flare.play | downloads: 452
-v1.0.6-quarg.farm | downloads: 7416
+v1.0.6-quarg.farm | downloads: 7418
 v1.0.2-ship.merging | downloads: 291
 v1.0.12-uniques | downloads: 223
 v1.0.5-control.station | downloads: 361
 v1.0.1-boss.loot | downloads: 321
 v1.1.3-space.fauna | downloads: 2581
-v1.1.2-disable.spaceport.repeatables | downloads: 1769
+v1.1.2-disable.spaceport.repeatables | downloads: 1771
 v1.0.7-coalition.shopping | downloads: 7811
-v1.0.5-too.many.asteroids | downloads: 5024
-v1.0.4-planet.map | downloads: 6247
-v1.0.4-no.more.mereti.mines | downloads: 6831
-v1.0.4-jump.gates | downloads: 7616
+v1.0.5-too.many.asteroids | downloads: 5026
+v1.0.4-planet.map | downloads: 6249
+v1.0.4-no.more.mereti.mines | downloads: 6834
+v1.0.4-jump.gates | downloads: 7618
 v1.0.4-gegno.pirates | downloads: 3056
-v1.0.3-tribute.republic | downloads: 6770
-v1.0.3-more.arfectas | downloads: 6307
-v1.0.3-kor.efret.shipyard | downloads: 7728
-v1.0.2-highrollers.ltd | downloads: 7116
-v1.0.2-automata.in.human.space | downloads: 8465
-v1.0.2-automata.destruction.0percent | downloads: 7628
-v1.0.1-kestrel.unlocks | downloads: 7370
-v1.0.1-disable.person.ships | downloads: 7307
-v1.0.5-landing.images | downloads: 7488
-v1.0.3-landing.images.highres | downloads: 7128
+v1.0.3-tribute.republic | downloads: 6773
+v1.0.3-more.arfectas | downloads: 6309
+v1.0.3-kor.efret.shipyard | downloads: 7730
+v1.0.2-highrollers.ltd | downloads: 7119
+v1.0.2-automata.in.human.space | downloads: 8467
+v1.0.2-automata.destruction.0percent | downloads: 7630
+v1.0.1-kestrel.unlocks | downloads: 7372
+v1.0.1-disable.person.ships | downloads: 7309
+v1.0.5-landing.images | downloads: 7490
+v1.0.3-landing.images.highres | downloads: 7130
 v1.0.25-additional.command.buttons.radial | downloads: 331
 v1.1.9-galactic.capital.investment | downloads: 960
 v1.0.1-ship.merging | downloads: 275
@@ -130,8 +130,8 @@ v1.0.7-human.labels | downloads: 5988
 v1.0.5-show.reputation | downloads: 3071
 v1.0.3-paint.your.ships | downloads: 5216
 v1.1.9-captureable.person.ships | downloads: 1542
-v1.0.9-bunrodea.missions | downloads: 9610
-v1.0.5-better.starts | downloads: 9570
+v1.0.9-bunrodea.missions | downloads: 9613
+v1.0.5-better.starts | downloads: 9572
 v1.0.4-control.station | downloads: 186
 v1.0.6-mission.helper | downloads: 67
 v1.0.5-mission.helper | downloads: 12
@@ -144,20 +144,20 @@ v1.1.8-captureable.person.ships | downloads: 49
 v1.1.7-galactic.capital.investment | downloads: 29
 v1.1.5-more.boarding.missions | downloads: 3348
 v1.1.5-hai.side.mission.unlocker | downloads: 2844
-v1.0.6-snowfeather.robotics | downloads: 7585
+v1.0.6-snowfeather.robotics | downloads: 7587
 v1.0.6-human.labels | downloads: 45
 v1.0.5-quarg.farm | downloads: 411
 v1.0.4-show.reputation | downloads: 56
 v1.0.4-mission.helper | downloads: 36
-v1.0.3-more.person.ships | downloads: 7196
+v1.0.3-more.person.ships | downloads: 7198
 v1.0.3-control.station | downloads: 41
 v1.0.2-paint.your.ships | downloads: 49
 v1.0.2-control.station | downloads: 5
-v1.0.1-outfits.weapon.slot | downloads: 7529
+v1.0.1-outfits.weapon.slot | downloads: 7531
 v1.0.2-combat.ai | downloads: 48
 v1.0.1-combat.ai | downloads: 4
 v1.0.0-combat.ai | downloads: 76
-v1.0.1-licenses | downloads: 8966
+v1.0.1-licenses | downloads: 8969
 v1.0.0-licenses | downloads: 5
 v1.0.3-mission.helper | downloads: 98
 v1.0.1-flare.play | downloads: 121
@@ -300,7 +300,7 @@ v1.0.1-too.many.asteroids | downloads: 4
 v1.0.1-quarg.farm | downloads: 122
 v1.0.1-expert.crew.members | downloads: 5
 v1.0.1-better.starts | downloads: 109
-v1.0.1-automata.destruction.0percent | downloads: 1964
+v1.0.1-automata.destruction.0percent | downloads: 1965
 v1.0.1-additional.command.buttons | downloads: 3
 v1.1.2-captureable.person.ships | downloads: 3
 v1.1.1-captureable.person.ships | downloads: 3
@@ -310,7 +310,7 @@ v1.0.0-quarg.farm | downloads: 3
 v1.0.1-control.station | downloads: 388
 v1.0.0-control.station | downloads: 3
 v1.0.0-additional.command.buttons.radial | downloads: 54
-v1.1.3-more.boarding.missions | downloads: 315
+v1.1.3-more.boarding.missions | downloads: 316
 v1.0.3-coalition.shopping | downloads: 99
 v1.0.2-coalition.shopping | downloads: 3
 v1.0.1-navy.licenses | downloads: 4
@@ -364,65 +364,65 @@ v1.1-galactic.capital.investment | downloads: 33
 
 
 # NUMBER OF RELEASES: 363
-# TOTAL DOWNLOADS: 367932
+# TOTAL DOWNLOADS: 368054
 
 
 # TOTAL DOWNLOAD NUMBER FOR EACH PLUGIN:
 additional.command.buttons 102
-additional.command.buttons.radial 10569
-automata.destruction.0percent 9596
-automata.in.human.space 8993
+additional.command.buttons.radial 10571
+automata.destruction.0percent 9599
+automata.in.human.space 8995
 avgi.licenses 236
-better.starts 10131
-boss.loot 9483
-bunrodea.missions 10358
-captureable.person.ships 9213
-coalition.shopping 9659
-combat.ai 10036
-comets 4590
-control.station 9785
+better.starts 10133
+boss.loot 9486
+bunrodea.missions 10361
+captureable.person.ships 9215
+coalition.shopping 9661
+combat.ai 10039
+comets 4593
+control.station 9787
 devil-run.unhidden 74
-disable.person.ships 7945
-disable.spaceport.repeatables 2644
-expert.crew.members 9140
-flare.play 7283
-fleet.mercy 2846
+disable.person.ships 7947
+disable.spaceport.repeatables 2646
+expert.crew.members 9143
+flare.play 7285
+fleet.mercy 2849
 free.worlds.5.years.later 378
-galactic.capital.investment 10009
-gegno.pirates 8958
-hai.side.mission.unlocker 7777
-heavy.traffic 4353
-highrollers.ltd 7358
-human.labels 7795
-job.coloring 4859
-jump.gates 8267
-kestrel.unlocks 7954
-kor.efret.shipyard 8539
-landing.images 8073
+galactic.capital.investment 10013
+gegno.pirates 8960
+hai.side.mission.unlocker 7780
+heavy.traffic 4355
+highrollers.ltd 7361
+human.labels 7797
+job.coloring 4862
+jump.gates 8269
+kestrel.unlocks 7956
+kor.efret.shipyard 8541
+landing.images 8075
 landing.images.android 359
-landing.images.highres 7537
-licenses 8971
-mission.helper 9638
-more.arfectas 8285
-more.boarding.missions 8834
-more.person.ships 7616
+landing.images.highres 7539
+licenses 8974
+mission.helper 9641
+more.arfectas 8287
+more.boarding.missions 8840
+more.person.ships 7618
 navy.licenses 588
-no.more.mereti.mines 7304
-outfits.weapon.slot 7909
-paint.your.ships 8050
+no.more.mereti.mines 7307
+outfits.weapon.slot 7911
+paint.your.ships 8052
 pirate.warlords 8
-planet.map 7087
+planet.map 7089
 planet.pluto 203
-portable.outfitter 765
-quarg.farm 8431
+portable.outfitter 769
+quarg.farm 8433
 real.fluff 114
 ship.cores 252
-ship.merging 8441
-show.reputation 8529
-snowfeather.robotics 8067
-space.fauna 7388
-too.many.asteroids 6687
-tribute.republic 7175
+ship.merging 8445
+show.reputation 8531
+snowfeather.robotics 8069
+space.fauna 7390
+too.many.asteroids 6689
+tribute.republic 7178
 unique.fix 48
-uniques 8285
-vague.improvements 4358
+uniques 8289
+vague.improvements 4362
